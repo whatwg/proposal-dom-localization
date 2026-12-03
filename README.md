@@ -201,7 +201,7 @@ Then the above example would produce a DOM matching the following representation
     <link rel="messages" href="uri/for/resource.msg" />
   </head>
   <body>
-    <h1 msg="greeting" msg-username="John">Welcome, John</h1>
+    <h1 msg="greeting" msg-username="John">Welcome, John.</h1>
   </body>
 </html>
 ```
@@ -549,13 +549,12 @@ Within the page, if we end up with e.g.
       href="/locale/common.msg"
       langavailable="ar ar-ae fr it"
     />
-    ...
-    <body>
-      <div lang="ar-Arab-AE-u-nu-Latn">
-        <span msg="some-message"></span>
-      </div>
-    </body>
   </head>
+  <body>
+    <div lang="ar-Arab-AE-u-nu-Latn">
+      <span msg="some-message"></span>
+    </div>
+  </body>
 </html>
 ```
 
