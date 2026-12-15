@@ -722,5 +722,5 @@ the identity of the following `<button>` element should be the same:
 ```
 
 ```properties
-submit_form = {#button}Submit{/button}
+submit-form = {#button}Submit{/button}
 ```
